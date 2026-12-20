@@ -64,14 +64,7 @@ Sessão de 1h31 em 3440x1440, Vulkan, FSR 4 em Quality, gravada com MangoHud.
 | Uso médio do processador | 53% |
 | Máximos | placa 64 °C, processador 71 °C |
 
-```mermaid
-%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#d1242f"}}}}%%
-xychart-beta
-    title "FPS médio a cada 5 minutos"
-    x-axis "Minuto" [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85]
-    y-axis "FPS" 0 --> 60
-    line [42.8, 39.0, 41.4, 45.8, 38.0, 35.1, 37.3, 34.6, 35.9, 37.5, 32.3, 35.6, 35.0, 34.7, 35.2, 39.2, 36.6, 38.4]
-```
+![FPS médio a cada 5 minutos: entre 32,3 e 45,8](resultados/fps.svg)
 
 Três pausas de uns 8 segundos ficaram fora da conta. O registro gravou valores absurdos nelas, e isso derrubava a média para 1,4 FPS.
 
