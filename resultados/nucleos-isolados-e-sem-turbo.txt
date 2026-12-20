@@ -1,0 +1,13 @@
+Comecou 16:29:31 - cada nucleo isolado
+nucleo_0     passou | 51s | max 66C | 4285 MHz
+nucleo_1     passou | 51s | max 67C | 4279 MHz
+nucleo_2     passou | 51s | max 66C | 4280 MHz
+nucleo_3     passou | 51s | max 68C | 4266 MHz
+nucleo_4     passou | 51s | max 66C | 4280 MHz
+nucleo_5     passou | 51s | max 70C | 4266 MHz
+Turbo desligado - todos os nucleos
+semturbo_1   passou | 41s | max 66C | 3675 MHz
+semturbo_2   passou | 41s | max 69C | 3667 MHz
+semturbo_3   passou | 41s | max 70C | 3667 MHz
+Turbo de volta: 1
+FIM 16:38:24
